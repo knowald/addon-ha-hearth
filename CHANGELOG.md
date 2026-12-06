@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.12.2] - 2026-12-06
+
+### Changed
+
+- Track [Hearth 0.12.2](https://github.com/knowald/ha-hearth/releases/tag/0.12.2)
+
+### Fixed
+
+- Load charts, sensor history, forecasts and the energy and calendar widgets for regular Home Assistant users
+- Stop showing "Some Home Assistant data may be out of date" to regular Home Assistant users
+- Close the token prompt once Home Assistant accepts a regular user's token
+
+### Added
+
+- Say under Settings > Alerts when a screen is connected as a regular user and automations cannot reach it
+
 ## [0.12.1] - 2026-12-06
 
 ### Changed
@@ -215,6 +231,7 @@
 
 _Initial release, tracking [Hearth 0.1.0](https://github.com/knowald/ha-hearth/releases/tag/0.1.0)._
 
+[0.12.2]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.2
 [0.12.1]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.1
 [0.12.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.0
 [0.11.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.11.0
