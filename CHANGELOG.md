@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.12.1] - 2026-12-06
+
+### Changed
+
+- Track [Hearth 0.12.1](https://github.com/knowald/ha-hearth/releases/tag/0.12.1)
+
+### Fixed
+
+- Show only the color controls a light supports in the light popup
+- Start vacuum cleaning modes that are button helpers
+- Show the whole camera picture in the camera popup
+
 ## [0.12.0] - 2026-11-26
 
 ### Changed
@@ -203,6 +215,7 @@
 
 _Initial release, tracking [Hearth 0.1.0](https://github.com/knowald/ha-hearth/releases/tag/0.1.0)._
 
+[0.12.1]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.1
 [0.12.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.0
 [0.11.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.11.0
 [0.10.1]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.10.1
