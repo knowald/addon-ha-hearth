@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.13.0] - 2026-12-07
+
+### Changed
+
+- Track [Hearth 0.13.0](https://github.com/knowald/ha-hearth/releases/tag/0.13.0)
+
+### Added
+
+- Set the sidebar width under Settings > Size and spacing, from 240 to 400 px, with an override per screen under This screen
+
+### Fixed
+
+- Keep the controls of the climate and temperature cards inside the card in a narrow column
+- Fit the sidebar clock with seconds into a narrow sidebar
+
 ## [0.12.2] - 2026-12-06
 
 ### Changed
@@ -231,6 +246,7 @@
 
 _Initial release, tracking [Hearth 0.1.0](https://github.com/knowald/ha-hearth/releases/tag/0.1.0)._
 
+[0.13.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.13.0
 [0.12.2]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.2
 [0.12.1]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.1
 [0.12.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.0
