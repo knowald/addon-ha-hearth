@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.14.0] - 2027-01-01
+
+### Changed
+
+- Track [Hearth 0.14.0](https://github.com/knowald/ha-hearth/releases/tag/0.14.0)
+- Size the camera popup to the picture and the screen
+- Show the star in popups only on screens that offer favorites
+
+### Added
+
+- Choose where favorites are offered: on phone-width screens, on every screen or nowhere
+- Add a Reload button to the message about a lost connection
+
+### Removed
+
+- Remove the attributes and the entity id from the camera popup
+
+### Fixed
+
+- Reconnect to Home Assistant by itself when a wall panel loses its connection
+- Keep the saved sign-in when Home Assistant refuses it only for a moment
+- Keep the page open when Reload is pressed while Hearth cannot be reached
+- Hide the stream token of a camera from its attributes
+
 ## [0.13.0] - 2026-12-07
 
 ### Changed
@@ -246,6 +270,7 @@
 
 _Initial release, tracking [Hearth 0.1.0](https://github.com/knowald/ha-hearth/releases/tag/0.1.0)._
 
+[0.14.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.14.0
 [0.13.0]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.13.0
 [0.12.2]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.2
 [0.12.1]: https://github.com/knowald/addon-ha-hearth/releases/tag/0.12.1
